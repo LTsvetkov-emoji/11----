@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="24" viewBox="0 0 120 24">
+  <g>
+    <rect x="1" y="1" width="22" height="22" fill="#a94624" stroke="#572b20" stroke-width="2"/>
+    <path d="M1 8h22M1 16h22M8 1v7M16 8v8M8 16v7" fill="none" stroke="#e0a06a" stroke-width="2"/>
+  </g>
+  <g transform="translate(24)">
+    <rect x="1" y="1" width="22" height="22" fill="#69737a" stroke="#d0d5d7" stroke-width="2"/>
+    <rect x="5" y="5" width="14" height="14" fill="#aab3b7"/>
+    <circle cx="7" cy="7" r="1" fill="#687077"/>
+    <circle cx="17" cy="7" r="1" fill="#687077"/>
+    <circle cx="7" cy="17" r="1" fill="#687077"/>
+    <circle cx="17" cy="17" r="1" fill="#687077"/>
+  </g>
+  <g transform="translate(48)">
+    <rect x="1" y="1" width="22" height="22" fill="#166da1" stroke="#0c4569" stroke-width="2"/>
+    <path d="M2 7c4-4 7 4 11 0s7 4 10 0M2 15c4-4 7 4 11 0s7 4 10 0" fill="none" stroke="#65b6d8" stroke-width="2"/>
+  </g>
+  <g transform="translate(72)">
+    <rect x="1" y="1" width="22" height="22" fill="#276f35" stroke="#174c25" stroke-width="2"/>
+    <circle cx="7" cy="9" r="5" fill="#379448"/>
+    <circle cx="15" cy="7" r="5" fill="#45a653"/>
+    <circle cx="12" cy="16" r="6" fill="#318440"/>
+  </g>
+  <g transform="translate(96)">
+    <rect x="1" y="1" width="22" height="22" fill="#595959" stroke="#b8b8b8" stroke-width="2"/>
+    <rect x="5" y="5" width="14" height="14" fill="#e5d000"/>
+    <circle cx="12" cy="12" r="5" fill="#ffb400"/>
+    <path d="M12 8v8M8 12h8" stroke="#fff1a0" stroke-width="2"/>
+  </g>
+</svg>
