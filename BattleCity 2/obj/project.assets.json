@@ -134,11 +134,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Учител по ИТ\\Образователни технологии\\11А ИТ\\BattleCity 2\\BattleCity2.csproj",
+      "projectUniqueName": "D:\\Учител по ИТ\\Образователни технологии\\11A-IT\\BattleCity 2\\BattleCity2.csproj",
       "projectName": "BattleCity2",
-      "projectPath": "D:\\Учител по ИТ\\Образователни технологии\\11А ИТ\\BattleCity 2\\BattleCity2.csproj",
+      "projectPath": "D:\\Учител по ИТ\\Образователни технологии\\11A-IT\\BattleCity 2\\BattleCity2.csproj",
       "packagesPath": "C:\\Users\\rog\\.nuget\\packages\\",
-      "outputPath": "D:\\Учител по ИТ\\Образователни технологии\\11А ИТ\\BattleCity 2\\obj\\",
+      "outputPath": "D:\\Учител по ИТ\\Образователни технологии\\11A-IT\\BattleCity 2\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\rog\\AppData\\Roaming\\NuGet\\NuGet.Config"
